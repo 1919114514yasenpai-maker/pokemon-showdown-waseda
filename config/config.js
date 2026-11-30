@@ -780,4 +780,3 @@ exports.nothrottle=true;
 exports.workers = 1;
 exports.subprocesses = false;
 exports.logchat = false;
-exports.port = 7860;
