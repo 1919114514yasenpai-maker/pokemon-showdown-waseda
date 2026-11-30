@@ -21,17 +21,16 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 
 	// mutsu_0120's rules
 	{
-		name: "[Gen 9] single 6350(rankedmatch's rule)",
-		mod :'gen9',
+		name: "[Gen 9] Single 6350",
+		mod: 'gen9',
 		gameType: 'singles',
-		ruleset:[
+		ruleset: [
 			'Flat Rules',
 			'Cancel Mod',
+			'Min Team Size = 3',
+			'Max Team Size = 6',
+			'Picked Team Size = 3',
 		],
-		teamLength: {
-			validate: [3,6],
-			battle: 3,
-		},
 	},
 	{
 		name: "[Champions] Single 6350",
@@ -41,11 +40,10 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			'Standard Champions',
 			'Flat Rules',
 			'Cancel Mod',
+			'Min Team Size = 3',
+			'Max Team Size = 6',
+			'Picked Team Size = 3',
 		],
-		teamLength: {
-			validate: [3, 6],
-			battle: 3,
-		},
 	},
 	
 	
