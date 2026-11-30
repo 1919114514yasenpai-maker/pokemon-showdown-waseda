@@ -777,3 +777,6 @@ exports.grouplist = [
 exports.loginserver =false;
 exports.serverpassword=Mutsu_0120;
 exports.nothrottle=true;
+exports.workers = 1;
+exports.subprocesses = false;
+exports.logchat = false;
