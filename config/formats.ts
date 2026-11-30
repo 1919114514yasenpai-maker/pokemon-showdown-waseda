@@ -22,7 +22,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	// mutsu_0120's rules
 	{
 		name: "[Gen 9] single 6350(rankedmatch's rule)",
-		mod ;'gen9',
+		mod :'gen9',
 		gameType: 'singles',
 		ruleset:[
 			'Flat Rules',
