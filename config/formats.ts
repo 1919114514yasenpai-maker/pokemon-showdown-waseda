@@ -46,7 +46,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			validate: [3, 6],
 			battle: 3,
 		},
-	}
+	},
 	
 	
 	// S/V Singles
