@@ -19,6 +19,36 @@ The column value will be ignored for repeat sections.
 
 export const Formats: import('../sim/dex-formats').FormatList = [
 
+	// mutsu_0120's rules
+	{
+		name: "[Gen 9] single 6350(rankedmatch's rule)",
+		mod ;'gen9',
+		gameType: 'singles',
+		ruleset:[
+			'Flat Rules',
+			'Cancel Mod',
+		],
+		teamLength: {
+			validate:,
+			battle: 3,
+		},
+	},
+	{
+		name: "[Champions] Single 6350",
+		mod: 'champions',
+		gameType: 'singles',
+		ruleset: [
+			'Standard Champions',
+			'Flat Rules',
+			'Cancel Mod',
+		],
+		teamLength: {
+			validate: [3, 6],
+			battle: 3,
+		},
+	}
+	
+	
 	// S/V Singles
 	///////////////////////////////////////////////////////////////////
 

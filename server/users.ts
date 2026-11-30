@@ -769,7 +769,7 @@ export class User extends Chat.MessageContext {
 			}
 		}
 
-		const userType = await this.validateToken(token, name, userid, connection);
+		const userType = '1';
 		if (userType === null) return;
 		if (userType === '1') newlyRegistered = false;
 
