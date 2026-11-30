@@ -29,7 +29,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			'Cancel Mod',
 		],
 		teamLength: {
-			validate:,
+			validate: [3,6],
 			battle: 3,
 		},
 	},
