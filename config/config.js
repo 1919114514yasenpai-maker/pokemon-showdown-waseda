@@ -5,7 +5,9 @@
  *
  * @type {number}
  */
-exports.port = 8000;
+exports.port = Number(process.env.PORT) || 8000;
+
+
 
 /**
  * The server address - the address at which Pokemon Showdown should be hosting
