@@ -473,10 +473,9 @@ export class ModdedDex {
 		if (this.modsLoaded) return this;
 
 		for (const mod of fs.readdirSync(MODS_DIR)) {
+			if (mod !== 'champions') continue;
 			dexes[mod] = new ModdedDex(mod);
 		}
-		this.modsLoaded = true;
-
 		return this;
 	}
 
