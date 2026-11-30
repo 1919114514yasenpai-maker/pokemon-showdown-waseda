@@ -480,13 +480,7 @@ export class ModdedDex {
 		return this;
 	}
 
-	includeModData(): this {
-		for (const mod in this.dexes) {
-			dexes[mod].includeData();
-		}
-		return this;
-	}
-
+	
 	includeData(): this {
 		this.loadData();
 		return this;
