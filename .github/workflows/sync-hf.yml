@@ -14,10 +14,10 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          git config user.name "Mutsu0120"
-          git config user.email "actions@github.com"
           rm -rf .git
           git init
+          git config --global user.name "Mutsu0120"
+          git config --global user.email "actions@github.com"
           git branch -M main
           git add .
           git commit -m "deploy"
