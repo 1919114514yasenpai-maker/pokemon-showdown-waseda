@@ -782,3 +782,5 @@ exports.nothrottle=true;
 exports.workers = 1;
 exports.subprocesses = false;
 exports.logchat = false;
+exports.proxyip = true;
+exports.noguestsecurity = true;
